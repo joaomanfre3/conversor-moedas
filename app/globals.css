@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  /* Tema claro com acento azul — câmbio limpo */
+  --color-ink: #14233a;
+  --color-accent: #2563eb; /* azul */
+  --color-paper: #f4f7fc;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  min-height: 100dvh;
+  color: var(--color-ink);
+  background:
+    radial-gradient(75% 45% at 50% -5%, #d7e4fb 0%, transparent 60%),
+    var(--color-paper);
+  background-attachment: fixed;
+}
+
+::selection {
+  background: #bfdbfe;
+  color: #14233a;
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%232563eb' stroke-width='2.5'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.9rem center;
+}
